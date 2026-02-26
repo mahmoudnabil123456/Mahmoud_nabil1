@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>رمضان كريم</title>
+  <link rel="stylesheet" href="mm.css">
+</head>
+<body>
+
+  <header>
+    <h1>🌙 رمضان كريم</h1>
+    <p>مواقيت الصلاة في القاهرة 🇪🇬</p>
+  </header>
+
+  <section class="prayer-times">
+    <div><h2>الفجر</h2><p id="fajr">05:04</p></div>
+    <div><h2>الظهر</h2><p id="dhuhr">12:05</p></div>
+    <div><h2>العصر</h2><p id="asr">15:28</p></div>
+    <div><h2>المغرب</h2><p id="maghrib">17:50</p></div>
+    <div><h2>العشاء</h2><p id="isha">19:08</p></div>
+  </section>
+
+  <footer>
+    <p>📅 مواقيت الصلاة تقريبية وقد تتغير حسب التاريخ والموقع.</p>
+    <p>mahmoud nabil web</p>
+  </footer>
+
+<script src="mm.js"></script>
+
+
+
+</body>
+</html>
